@@ -11,7 +11,7 @@ The <a href="https://bazel.ros.org">ROS Central Registry</a> provides <a href= "
 ## lyrical.2026-10-05.rcr.2
 ![linting](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/asymingt/f796805a77e0f05cc837b18e60142773/raw/linting.json)
 ![tooling](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/asymingt/f796805a77e0f05cc837b18e60142773/raw/tooling.json)
-![docs build](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/asymingt/f796805a77e0f05cc837b18e60142773/raw/docs_build.json)
+![documentation](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/asymingt/f796805a77e0f05cc837b18e60142773/raw/docs_build.json)
 
 <table>
   <thead>
@@ -23,11 +23,11 @@ The <a href="https://bazel.ros.org">ROS Central Registry</a> provides <a href= "
     <tr>
       <th align="left">Platform</th>
       <th align="center">desktop_full</th>
-      <th align="center">FastDDS(s)</th>
-      <th align="center">FastDDS(d)</th>
+      <th align="center">FastDDS (sta)</th>
+      <th align="center">FastDDS (dyn)</th>
       <th align="center">CycloneDDS</th>
       <th align="center">Zenoh</th>
-      <th align="center">RTI Connext</th>
+      <th align="center">ConnextDDS</th>
     </tr>
   </thead>
   <tbody>
